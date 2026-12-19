@@ -29,5 +29,3 @@
 </p>
 
 <p align="center"><a href="https://github.com/registeel0379">GitHub</a> · <a href="https://store.iriscraft.org/">Website</a></p>
-
-<p align="center"><sub>registeel0379 · Contribution city generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=registeel0379">GitSkins</a></sub></p>
